@@ -26,6 +26,24 @@ pick one. run the command from your project, then choose your coding agent. the 
 4. **bun** `bunx skills add paulinewee/crisp`
 5. **ask your agent** “install the crisp-ui skill from https://github.com/paulinewee/crisp for this project.”
 
+### install for a specific agent
+
+already know where you want it? run one of these from your project.
+
+1. **claude code** `npx skills add paulinewee/crisp -a claude-code`. then try `/crisp-ui review this screen`.
+2. **codex** `npx skills add paulinewee/crisp -a codex`
+3. **cursor** `npx skills add paulinewee/crisp -a cursor`
+4. **gemini cli** `npx skills add paulinewee/crisp -a gemini-cli`
+5. **github copilot** `npx skills add paulinewee/crisp -a github-copilot`
+6. **openclaw** `npx skills add paulinewee/crisp -a openclaw`
+
+for another agent, find its name in the [supported agents list](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) and use it after `-a`.
+
+### other setups
+
+1. **claude.ai** from a git clone of this repo, run `git archive --format=zip --prefix=crisp-ui/ -o crisp-ui.zip HEAD SKILL.md`. then [upload the zip as a custom skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+2. **custom orchestrator** give the agent that builds or reviews the ui the contents of [SKILL.md](SKILL.md) as task instructions. if a planner hands the work to another agent, include the instructions in that handoff.
+
 <details>
 <summary>manual install for codex</summary>
 
