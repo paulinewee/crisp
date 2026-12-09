@@ -1,6 +1,10 @@
-# crisp-ui
+# crisp ui
 
-slop comes from excess, spray, and incoherence, using anything for any purpose.
+intentional principles for design and engineering
+
+## philosophy
+
+slop comes from excess, spray, and incoherence: using anything for any purpose.
 
 i have the opposite approach to working with ui + ai: i exert extreme dominium, control, or boundaries. the best designers are auteurs and control freaks. they're sticklers for something. this is what i'm a stickler for.
 
