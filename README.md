@@ -12,13 +12,13 @@ i have the opposite approach to working with ui + ai: i exert extreme dominium, 
 
 if you use this, you're drawing from my convictions about software design. here are some of my values:
 
-1. priorities. every screen is ultimately leading you to at maximum 1-2 insights or actions. what are they? the answer should explain itself at first squint.
-2. less is always more. i want user action to reveal detail, but i don't tell when i can show or say it more succinctly
-3. consistency matters, brand matters, and cleanliness matters. design is hygiene
-4. i tend to reference editorial design, which is high-concept. it often uses the spaces / areas of the page strategically, ie grids, quadrants, and negative space. to me it's fresh and bright and catches the eye, allowing the user to notice the beauty of the software again instead of having their eyes glaze over the same old layout patterns
-5. like a closet, many things will be standard, reliable, and of high quality, and occasionally you should have a few statement pieces. i design around these things
-6. handle accessibility, alt text, and designing for a wide range of possible states including edge cases and errors. design with the default assumption that at least half of your audience will not be on a happy path but should still have a good time
-7. ornamentation is not an excuse for a lack of clarity. be direct. set user expectations and treat users as intelligent; your software is no different from a cafe or a store or a book, it is another surface of the world and people will struggle most when you don't make it clear what the expectations are and how the environment is designed
+1. **prioritize**. every screen should lead you to at maximum 1-2 insights or actions. what are they? the answer should explain itself at first squint.
+2. **remove**. less is always more. i want user action to reveal detail, but i don't tell when i can show or say it more succinctly
+3. **clean**. consistency matters, brand matters, and cleanliness matters. design is hygiene
+4. **concept**. i tend to reference editorial design, which is high-concept. it often uses the spaces / areas of the page strategically, ie grids, quadrants, and negative space. to me it's fresh and bright and catches the eye, allowing the user to notice the beauty of the software again instead of having their eyes glaze over the same old layout patterns
+5. **statements**. like a closet, many things will be standard, reliable, and of high quality, and occasionally you should have a few statement pieces.
+6. **states**. handle accessibility, alt text, and designing for a wide range of possible states including edge cases and errors. design with the default assumption that at least half of your audience will not be on a happy path but should still have a good time
+7. **direct**. set user expectations and treat users as intelligent; your software is no different from a cafe or a store or a book, it is another surface of the world and people will struggle most when you don't make it clear what the expectations are and how the environment is designed
 
 ## install
 
