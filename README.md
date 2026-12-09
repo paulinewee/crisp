@@ -10,7 +10,7 @@ i have the opposite approach to working with ui + ai: i exert extreme dominium, 
 
 "good ui" looks like it all looks the same, but the best software designers all have their tics, the same way programmers all have their niche programming opinions. so any taste you inherit will reference someone's view of the world.
 
-if you use this, you're drawing from my convictions about what crisp ui looks and feels like. here are some of my values:
+if you use this, you're drawing from my convictions about software design. here are some of my values:
 
 1. priorities. every screen is ultimately leading you to at maximum 1-2 insights or actions. what are they? the answer should explain itself at first squint.
 2. less is always more. i want user action to reveal detail, but i don't tell when i can show or say it more succinctly
