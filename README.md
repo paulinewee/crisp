@@ -1,6 +1,6 @@
 # crisp ui
 
-intentional principles for design and engineering
+intentional principles for design and engineering. now a skill
 
 ## philosophy
 
