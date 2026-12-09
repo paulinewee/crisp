@@ -18,13 +18,32 @@ if you use this, you're drawing from my convictions about what crisp ui looks an
 
 ## install
 
-download or clone this repo. from the folder containing this readme, run the following to install the skill for codex.
+pick one. run the command from your project, then choose your coding agent. the [skills cli](https://github.com/vercel-labs/skills#install-a-skill) installs crisp-ui for that project. add `-g` to use it across projects.
+
+1. **npm** `npx skills add paulinewee/crisp`
+2. **pnpm** `pnpm dlx skills add paulinewee/crisp`
+3. **yarn (2+)** `yarn dlx skills add paulinewee/crisp`
+4. **bun** `bunx skills add paulinewee/crisp`
+5. **ask your agent** “install the crisp-ui skill from https://github.com/paulinewee/crisp for this project.”
+
+<details>
+<summary>manual install for codex</summary>
+
+from a local copy of this repo, run:
 
 ```sh
 mkdir -p ~/.agents/skills/crisp-ui
 cp SKILL.md ~/.agents/skills/crisp-ui/
 ```
 
+</details>
+
 ## use
 
-in codex, try `$crisp-ui review this dashboard. what stands out at first squint, and what should?`
+give your agent a screen, a component, or a screenshot. say what the person using it came to do. in codex, start with `$crisp-ui`. here are a few prompts you can steal.
+
+1. **review a screen.** “$crisp-ui look at this billing dashboard. can you tell what's overdue at first squint? give me the two changes you'd make first. leave the code alone.”
+2. **build from scratch.** “$crisp-ui build an invoice detail page. lead with the amount due and the due date. make ‘pay invoice’ the primary action. keep the receipt one click away.”
+3. **edit what’s there.** “$crisp-ui tighten this settings page. cut any subtitle that repeats its heading. keep the warning that tells me who loses access if i turn sharing off.”
+4. **try another layout.** “$crisp-ui these four cards all look equally important. mock up two versions of this report. lead one with the key number and the other with the trend. use the same data in both.”
+5. **check the rough edges.** “$crisp-ui try this checkout on a narrow screen with a long email and a declined card. can i find the error, fix it with a keyboard, and retry without losing what i typed? fix what gets in the way.”
